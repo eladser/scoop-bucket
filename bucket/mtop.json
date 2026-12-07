@@ -1,12 +1,12 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "htop for your local AI",
     "homepage": "https://github.com/eladser/mtop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eladser/mtop/releases/download/v1.7.0/mtop_1.7.0_windows_amd64.zip",
-            "hash": "ead3b1a571c3e5ec7ebc82550d7b36b1c9562ddbfd1f43c4db7f678513afaa15"
+            "url": "https://github.com/eladser/mtop/releases/download/v1.8.0/mtop_1.8.0_windows_amd64.zip",
+            "hash": "ecfa3305211686353e52d3ab2f3fdcb81fa165619597ed762576c31e654f3e54"
         }
     },
     "bin": "mtop.exe",
